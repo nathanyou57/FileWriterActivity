@@ -1,0 +1,9 @@
+# Ignore all non-Java files
+*.class
+*.txt
+*.log
+*.dat
+*.DS_Store
+
+# Ignore .DS_Store files on macOS
+.DS_Store
