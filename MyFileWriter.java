@@ -4,12 +4,12 @@ public class MyFileWriter {
 
     public static void createHiddenFile() {
         try {
-            File hiddenFile = new File(".secretpassword.txt");
+            File hiddenFile = new File("aboutSydney.txt");
             
             if (!hiddenFile.exists()) {
                 BufferedWriter writer = new BufferedWriter(new FileWriter(hiddenFile));
 
-                writer.write("TheSecretPassword");
+                writer.write("Haha Nathan I don't care about your fun facts");
                 writer.close();
                 System.out.println("Hidden file created with password.");
             }
@@ -41,6 +41,8 @@ public class MyFileWriter {
             System.out.println("Error creating the regular file inside the hidden folder.");
             e.printStackTrace();
         }
+        System.out.println("Sydney's herrrre");
+
     }
 
     public static void main(String[] args) {
