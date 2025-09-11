@@ -41,6 +41,8 @@ public class MyFileWriter {
             System.out.println("Error creating the regular file inside the hidden folder.");
             e.printStackTrace();
         }
+        System.out.println("Sydney's herrrre");
+
     }
 
     public static void main(String[] args) {
