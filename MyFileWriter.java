@@ -2,18 +2,26 @@ import java.io.*;
 
 public class MyFileWriter {
 
+    public static void CreateDir(String name) { // heyyyy bro i slid this in just for u
+        if (new File(name).exists()) {
+            return;
+        } else {
+            File newDir = new File(name);
+            newDir.mkdir();
+        }
+    }
+
     public static void createHiddenFile() {
         try {
             File hiddenFile = new File("aboutSydney.txt");
-            
+
             if (!hiddenFile.exists()) {
                 BufferedWriter writer = new BufferedWriter(new FileWriter(hiddenFile));
 
                 writer.write("Haha Nathan I don't care about your fun facts");
                 writer.close();
                 System.out.println("Hidden file created with password.");
-            }
-            else {
+            } else {
                 System.out.println("The hidden file already exists.");
             }
         } catch (IOException e) {
